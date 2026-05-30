@@ -47,7 +47,7 @@ const Navbar = () => {
               <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-neon-blue to-neon-purple opacity-0 group-hover:opacity-30 blur-lg transition-opacity" />
             </div>
             <span className="text-lg font-bold bg-gradient-to-r from-neon-blue to-neon-purple bg-clip-text text-transparent hidden sm:block">
-              AntiGravity
+              AI Resume Analyzer
             </span>
           </Link>
 

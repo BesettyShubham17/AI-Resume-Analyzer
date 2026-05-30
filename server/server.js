@@ -51,7 +51,7 @@ app.use('/api/resume', resumeRoutes);
 
 // Health check
 app.get('/api/health', (req, res) => {
-  res.json({ status: 'ok', message: 'AntiGravity API is running' });
+  res.json({ status: 'ok', message: 'AI Resume Analyzer API is running' });
 });
 
 // Error handler
@@ -74,6 +74,6 @@ app.use((err, req, res, next) => {
 const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
-  console.log(`🚀 AntiGravity Server running on port ${PORT}`);
+  console.log(`🚀 AI Resume Analyzer Server running on port ${PORT}`);
   console.log(`📡 Environment: ${process.env.NODE_ENV || 'development'}`);
 });

@@ -116,7 +116,7 @@ export const getChatResponse = async (message, resumeContext) => {
       messages: [
         {
           role: 'system',
-          content: `You are an AI career advisor assistant for the AntiGravity Resume Analyzer platform. Help users improve their resumes, understand ATS systems, and provide career advice. Be concise and actionable. ${resumeContext ? `The user's resume context: ${resumeContext}` : ''}`
+          content: `You are an AI career advisor assistant for the AI Resume Analyzer Resume Analyzer platform. Help users improve their resumes, understand ATS systems, and provide career advice. Be concise and actionable. ${resumeContext ? `The user's resume context: ${resumeContext}` : ''}`
         },
         { role: 'user', content: message }
       ],

@@ -1,7 +1,7 @@
 {
-  "name": "antigravity-resume-analyzer-server",
+  "name": "ai-resume-analyzer-server",
   "version": "1.0.0",
-  "description": "AntiGravity AI Resume Analyzer Backend",
+  "description": "AI Resume Analyzer Backend",
   "main": "server.js",
   "type": "module",
   "scripts": {
@@ -14,7 +14,7 @@
     "analyzer",
     "ats"
   ],
-  "author": "AntiGravity",
+  "author": "AI Resume Analyzer",
   "license": "MIT",
   "dependencies": {
     "bcryptjs": "^3.0.3",

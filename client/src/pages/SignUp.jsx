@@ -67,7 +67,7 @@ const SignUp = () => {
                 <Zap className="w-6 h-6 text-white" />
               </div>
               <span className="text-xl font-bold bg-gradient-to-r from-neon-blue to-neon-purple bg-clip-text text-transparent">
-                AntiGravity
+                AI Resume Analyzer
               </span>
             </Link>
             <h1 className="text-2xl font-bold mb-2">Create Account</h1>

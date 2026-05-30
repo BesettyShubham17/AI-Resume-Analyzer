@@ -46,7 +46,7 @@ const Landing = () => {
   ];
 
   const testimonials = [
-    { name: 'Sarah Chen', role: 'Software Engineer at Google', text: 'AntiGravity helped me optimize my resume and land my dream job. The ATS analysis was incredibly accurate.', rating: 5 },
+    { name: 'Sarah Chen', role: 'Software Engineer at Google', text: 'AI Resume Analyzer helped me optimize my resume and land my dream job. The ATS analysis was incredibly accurate.', rating: 5 },
     { name: 'Marcus Johnson', role: 'Product Manager at Meta', text: 'The AI suggestions transformed my resume from average to outstanding. Got 3x more interview callbacks.', rating: 5 },
     { name: 'Priya Patel', role: 'Data Scientist at Netflix', text: 'Best resume tool I have ever used. The skill insights and job matching features are game-changers.', rating: 5 },
   ];
@@ -146,7 +146,7 @@ const Landing = () => {
                   <div className="w-3 h-3 rounded-full bg-red-500" />
                   <div className="w-3 h-3 rounded-full bg-yellow-500" />
                   <div className="w-3 h-3 rounded-full bg-green-500" />
-                  <span className="text-xs text-text-muted ml-2">AntiGravity Dashboard</span>
+                  <span className="text-xs text-text-muted ml-2">AI Resume Analyzer Dashboard</span>
                 </div>
                 <div className="grid grid-cols-3 gap-4">
                   <div className="glass-card p-4">
@@ -326,9 +326,9 @@ const Landing = () => {
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <Zap size={20} className="text-neon-blue" />
-            <span className="font-bold bg-gradient-to-r from-neon-blue to-neon-purple bg-clip-text text-transparent">AntiGravity</span>
+            <span className="font-bold bg-gradient-to-r from-neon-blue to-neon-purple bg-clip-text text-transparent">AI Resume Analyzer</span>
           </div>
-          <p className="text-sm text-text-muted">&copy; Shubham Besetty AntiGravity AI. All rights reserved.</p>
+          <p className="text-sm text-text-muted">&copy; Shubham Besetty AI Resume Analyzer. All rights reserved.</p>
           <div className="flex gap-6">
             <a href="#" className="text-sm text-text-muted hover:text-neon-blue transition-colors">Privacy</a>
             <a href="#" className="text-sm text-text-muted hover:text-neon-blue transition-colors">Terms</a>

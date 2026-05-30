@@ -55,7 +55,7 @@ const Sidebar = () => {
               animate={{ opacity: 1 }}
               className="text-base font-bold bg-gradient-to-r from-neon-blue to-neon-purple bg-clip-text text-transparent whitespace-nowrap"
             >
-              AntiGravity
+              AI Resume Analyzer
             </motion.span>
           )}
         </div>
